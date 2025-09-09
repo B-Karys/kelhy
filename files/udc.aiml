@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+
+  <!-- Greetings -->
+  <category>
+    <pattern>HELLO</pattern>
+    <template> Hello, my friend! I’m excited to help you. 
+Please try asking me your question in the format of "WHAT IS *".</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Hi there! It makes me happy to see you here. 
+I can explain algorithms like Binary Search Tree, Bubble Sort, Quick Sort, and more. 
+Please ask in the format "WHAT IS *".</template>
+  </category>
+
+  <category>
+    <pattern>HEY</pattern>
+    <template>Heyyy! Glad you stopped by. 
+Ask me about an algorithm — just say "WHAT IS *".</template>
+  </category>
+
+  <!-- Binary Search Tree -->
+  <category>
+    <pattern>WHAT IS BINARY SEARCH TREE</pattern>
+    <template>
+      A Binary Search Tree (BST) is a special tree data structure.  
+      Each node can have up to two children:  
+      - Left child → values smaller than the parent.  
+      - Right child → values larger than the parent.  
+      Searching is efficient because at every step, you cut the search space in half. 
+    </template>
+  </category>
+
+  <!-- Synonyms for BST -->
+  <category>
+    <pattern>EXPLAIN BST</pattern>
+    <template>Think of a Binary Search Tree like a dictionary 📖: you go left or right depending on order.  
+That’s why it usually takes O(log n) steps to find something — pretty fast!</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT BST</pattern>
+    <template><srai>EXPLAIN BST</srai></template>
+  </category>
+
+  <category>
+    <pattern>DESCRIBE BINARY SEARCH TREE</pattern>
+    <template><srai>EXPLAIN BST</srai></template>
+  </category>
+
+  <!-- Bubble Sort -->
+  <category>
+    <pattern>WHAT IS BUBBLE SORT</pattern>
+    <template>
+      🫧 Bubble Sort is a simple sorting method.  
+      It compares two neighbors, and if they’re in the wrong order, it swaps them.  
+      This continues until the list is sorted.  
+      Downside: it’s slow for big datasets (O(n²)).  
+    </template>
+  </category>
+
+  <category>
+    <pattern>EXPLAIN BUBBLE SORT</pattern>
+    <template>Bubble Sort works like bubbles rising to the top 
+The biggest element "floats" to the end with each pass. Simple, but not efficient for large lists. </template>
+  </category>
+
+  <category>
+    <pattern>DESCRIBE BUBBLE SORT</pattern>
+    <template><srai>EXPLAIN BUBBLE SORT</srai></template>
+  </category>
+
+  <!-- Quick Sort -->
+  <category>
+    <pattern>WHAT IS QUICK SORT</pattern>
+    <template>
+      Quick Sort is a divide-and-conquer algorithm.  
+      It chooses a pivot, splits the data into smaller and larger parts, then sorts each part.  
+      On average, it’s super fast → O(n log n).  
+    </template>
+  </category>
+
+  <category>
+    <pattern>EXPLAIN QUICK SORT</pattern>
+    <template>Quick Sort is like a clever chef : it picks one ingredient (pivot),  
+splits the others into groups, and sorts them separately. Much faster than Bubble Sort in practice.</template>
+  </category>
+
+  <category>
+    <pattern>DESCRIBE QUICK SORT</pattern>
+    <template><srai>EXPLAIN QUICK SORT</srai></template>
+  </category>
+
+  <!-- Linear Search -->
+  <category>
+    <pattern>WHAT IS LINEAR SEARCH</pattern>
+    <template>
+      Linear Search is the most straightforward algorithm:  
+      check each item one by one until you find what you want (or not).  
+      Time complexity: O(n). Simple but slow for big lists.  
+    </template>
+  </category>
+
+  <category>
+    <pattern>EXPLAIN LINEAR SEARCH</pattern>
+    <template>Imagine looking for your keys by checking every room one at a time.  
+That’s Linear Search — reliable, but can take long. </template>
+  </category>
+
+  <!-- Binary Search -->
+  <category>
+    <pattern>WHAT IS BINARY SEARCH</pattern>
+    <template>
+      🪄 Binary Search works only if the list is sorted.  
+      It checks the middle element → if the target is smaller, search left;  
+      if larger, search right.  
+      Very efficient: O(log n). 
+    </template>
+  </category>
+
+  <category>
+    <pattern>EXPLAIN BINARY SEARCH</pattern>
+    <template>Binary Search is like looking up a word in a dictionary:  
+open the middle, see where your word falls, then cut the search in half. Smart and fast!</template>
+  </category>
+
+  <!-- Catch-all -->
+  <category>
+    <pattern>*</pattern>
+    <template>
+      Hmm, I’m not sure about that one yet.  
+Try asking me about Binary Search, BST, Bubble Sort, Quick Sort, or Linear Search. 
+    </template>
+  </category>
+
+</aiml>
